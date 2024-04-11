@@ -12,10 +12,25 @@ Ik koos voornamelijk voor Drupal omdat het door een Belg is gecreëerd.
  'docker run -d --name mysqldatabase -e MYSQL_ROOT_PASSWORD=root mysql:latest' 
 2. Maak en run een container van deze image, en link het met mysqldatabase met volgend commando:\
  'docker run -d --name drupal-container -p 8080:80 --link mysqldatabase -e MYSQL_USERNAME=root -e MYSQL_PASSWORD=root drupal:latest'
-3. Surf naar http://localhost:8080
+3. Surf naar http://localhost:8080 en vul de forms in
+4. Onder 'Set up database' -> 'Advanced options' moet je de hostnaam aanpassen naar de naam van je DB container
+
 ### Hulpbronnen
 
 # Mijn CV-pagina
 ### Step-By-Step
-### Screenshots verschillende stappen
+1. Surf naar http://localhost:8080/
+2. Click op 'Edit' knop rechtsboven in de pagina
+3. Ga naar 'Content' en duw op 'Add Content'
+4. Kies voor 'Basic page' 
+5. Vul de form in naar je voorkeur
+6. Duw op 'Save Changes'
+### Screenshots versch
+![drupalguide1](https://github.com/TizianLange/IT-Landscape/assets/161643724/8a80bb25-7be3-4468-93ee-3af1299864e6)
+illende stappen
+![dr
+![drupalguide3](https://github.com/TizianLange/IT-Landscape/assets/161643724/f7a2f7a2-db6b-466e-9540-ddd2a2d39f77)
+upalguide2](https://github.com/TizianLange/IT-Landscape/assets/161643724/71c8e2d1-019d-4b32-b8ce-88dfcf627360)
+
 ### Screenshot eindresultaat
+![drupalguide4](https://github.com/TizianLange/IT-Landscape/assets/161643724/67f1e29d-526d-41f4-9766-8bf4bffcea92)
