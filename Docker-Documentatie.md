@@ -5,6 +5,10 @@ Docker is een applicatie die het mogelijk maakt voor developers om applicaties i
 De containers zijn relatief kleine eenheden die software en hun dependencies verpakken.
 Dit zorgt er voor dat de applicaties kunnen uitgevoerd worden in verschillende environments/op verschillende besturingssystemen.
 ### Belangrijke concepten
+* Containers
+* Images
+* Dockerfile
+* Docker Hub
 
 # Installatie instructies
 ### Step-by-step
