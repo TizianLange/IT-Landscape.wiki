@@ -10,7 +10,7 @@
 3. Wacht tot de download klaar is en voer dan het bestand uit
 4. Volg de installatie instructies en herstart je computer
 ### Hulpbronnen
-Indien er problemen oplopen tijdens het installatie proces vindt je op onderstaande link uitgebreide hulp per besturingssysteem
+Indien er problemen oplopen tijdens het installatie proces vindt je uitgebreide hulp per besturingssysteem  op de volgende link: 
 https://docs.docker.com/get-docker/
 
 
