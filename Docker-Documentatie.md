@@ -1,6 +1,9 @@
 # Inleiding
 ### Wat is Docker?
-### Waarvoor wordt het gebruikt?
+Docker is een applicatie die het mogelijk maakt voor developers om applicaties in containers: te bouwen, door te sturen en uit te voeren.
+### Waarom wordt het gebruikt?
+De containers zijn relatief kleine eenheden die software en hun dependencies verpakken.
+Dit zorgt er voor dat de applicaties kunnen uitgevoerd worden in verschillende environments/op verschillende besturingssystemen.
 ### Belangrijke concepten
 
 # Installatie instructies
