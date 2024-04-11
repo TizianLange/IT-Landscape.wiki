@@ -7,8 +7,8 @@ Dit zorgt er voor dat de applicaties kunnen uitgevoerd worden in verschillende e
 ### Belangrijke concepten
 * Containers: Een container is een software eenheid die code en de bijbehorende dependencies bundelt in 1 pakketje. Een container bevat dus alles wat nodig is om een bepaalde software uit te voeren, in eender welke environment. Een container gebruikt een image als soort van blauwdruk voor de applicatie. Er kunnen meerdere containers aangemaakt worden volgens 1 image. Deze opereren los van elkaar.
 * Images: Een image is de blauwdruk welke definieert hoe de applicatie zal aangemaakt en uitgevoerd zal worden. 
-* Dockerfile: Zie titel: Dockerfile
-* Docker Hub: Zie titel: Docker Hub
+* Dockerfile: Zie titel => Dockerfile
+* Docker Hub: Zie titel => Docker Hub
 
 # Installatie instructies
 ### Step-by-step
