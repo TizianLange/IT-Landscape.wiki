@@ -49,6 +49,8 @@ Een Dockerfile is een bestand dat instructies bevat voor het bouwen van een Dock
 De Dockerfile definieert de environment en configuratie die nodig zal zijn voor het succesvol uitvoeren van je applicatie in een Docker Container.
 Het bestand specificieert bv. de dependencies die moeten geïnstalleerd worden, environment variabelen, commando's die uitgevoerd moeten worden, ...
 ### Voorbeeld
+![dockerFile](https://github.com/TizianLange/IT-Landscape/assets/161643724/b3b63ae8-10e2-428e-baa0-f6ffb92657a7)
+
 
 # Docker Compose
 ### Wat is Docker Compose?
@@ -59,3 +61,4 @@ Alle noodzakelijke configuraties worden in 1 YAML bestand geplaatst: 'docker-com
 * Je kan specificeren uit welke containers je applicatie bestaat (Gepaard met hun dependencies etc.)
 
 ### Voorbeeld
+![dockerCompose](https://github.com/TizianLange/IT-Landscape/assets/161643724/c218ea1a-3d6a-4ac6-9a00-5ec4843215b7)
