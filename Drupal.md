@@ -25,9 +25,8 @@ Ik koos voornamelijk voor Drupal omdat het door een Belg is gecreëerd.
 4. Kies voor 'Basic page' 
 5. Vul de form in naar je voorkeur
 6. Duw op 'Save Changes'
-### Screenshots versch
+### Screenshots verschillende stappen
 ![drupalguide1](https://github.com/TizianLange/IT-Landscape/assets/161643724/8a80bb25-7be3-4468-93ee-3af1299864e6)
-illende stappen
 ![dr
 ![drupalguide3](https://github.com/TizianLange/IT-Landscape/assets/161643724/f7a2f7a2-db6b-466e-9540-ddd2a2d39f77)
 upalguide2](https://github.com/TizianLange/IT-Landscape/assets/161643724/71c8e2d1-019d-4b32-b8ce-88dfcf627360)
