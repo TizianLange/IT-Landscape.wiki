@@ -45,10 +45,17 @@ Opties: docker ps -a Geeft een lijst van alle containers. Dus inclusief niet act
 
 # Docker File
 ### Wat is een Dockerfile?
-### Hoe wordt het gebruikt om een Docker-image te maken?
+Een Dockerfile is een bestand dat instructies bevat voor het bouwen van een Docker Image. 
+De Dockerfile definieert de environment en configuratie die nodig zal zijn voor het succesvol uitvoeren van je applicatie in een Docker Container.
+Het bestand specificieert bv. de dependencies die moeten geïnstalleerd worden, environment variabelen, commando's die uitgevoerd moeten worden, ...
 ### Voorbeeld
 
 # Docker Compose
 ### Wat is Docker Compose?
-### Hoe wordt het gebruikt om Docker Containers te beheren?
+Docker Compose is een hulpmiddel voor het uitvoeren van applicaties die meerdere Docker Containers gebruiken.
+Alle noodzakelijke configuraties worden in 1 YAML bestand geplaatst: 'docker-compose.yml'
+=>
+* Docker Compose voegt automatisch een standaard netwerk toe voor je systemen, zodat deze onderling kunnen communiceren.
+* Je kan specificeren uit welke containers je applicatie bestaat (Gepaard met hun dependencies etc.)
+* 
 ### Voorbeeld
