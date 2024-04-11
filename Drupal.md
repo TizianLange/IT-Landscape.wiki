@@ -4,7 +4,7 @@ Ik koos voornamelijk voor Drupal omdat het door een Belg is gecreëerd.
 ### Belangrijkste concepten
 * PHP: Drupal is geschreven in de PHP programmeertaal
 * Website-builder: Drupal is een gratis , open-source platform om websites te bouwen zonder programmeer skills.
-* Bekende websites die gebruik maken van Drupal: * The City of London * Australian Government * Tesla * Pinterest 
+* Bekende websites die gebruik maken van Drupal: The City of London , Australian Government , Tesla , Pinterest 
 # Opstart-instructies
 ### Step-By-Step 
 ### Hulpbronnen
