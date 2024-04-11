@@ -8,6 +8,9 @@ Ik koos voornamelijk voor Drupal omdat het door een Belg is gecreëerd.
 * Bekende websites die gebruik maken van Drupal: The City of London, Australian Government, Tesla, Pinterest 
 # Opstart-instructies
 ### Step-By-Step 
+1. Krijg de drupal image van https://hub.docker.com/_/drupal/ met het 'docker pull drupal' commando
+2. Maak en run een container van deze image met volgend commando: 'docker run --name some-drupal -p 8080:80 -d drupal'
+3. Surf naar http://localhost:8080
 ### Hulpbronnen
 
 # Mijn CV-pagina
