@@ -57,5 +57,5 @@ Alle noodzakelijke configuraties worden in 1 YAML bestand geplaatst: 'docker-com
 =>
 * Docker Compose voegt automatisch een standaard netwerk toe voor je systemen, zodat deze onderling kunnen communiceren.
 * Je kan specificeren uit welke containers je applicatie bestaat (Gepaard met hun dependencies etc.)
-* 
+
 ### Voorbeeld
