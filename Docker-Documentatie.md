@@ -5,7 +5,14 @@
 
 # Installatie instructies
 ### Step-by-step
+1. Ga naar https://www.docker.com/products/docker-desktop/
+2. Click op de het pijltje naast de download knop en selecteer je besturingssysteem
+3. Wacht tot de download klaar is en voer dan het bestand uit
+4. Volg de installatie instructies en herstart je computer
 ### Hulpbronnen
+Indien er problemen oplopen tijdens het installatie proces vindt je op onderstaande link uitgebreide hulp per besturingssysteem
+https://docs.docker.com/get-docker/
+
 
 # Basis commando's
 
