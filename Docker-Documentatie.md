@@ -1,22 +1,22 @@
-## Inleiding
+# Inleiding
 ### Wat is Docker?
 ### Waarvoor wordt het gebruikt?
 ### Belangrijke concepten
 
-## Installatie instructies
+# Installatie instructies
 ### Step-by-step
 ### Hulpbronnen
 
-## Basis commando's
+# Basis commando's
 
 
 
-## Docker File
+# Docker File
 ### Wat is een Dockerfile?
 ### Hoe wordt het gebruikt om een Docker-image te maken?
 ### Voorbeeld
 
-## Docker Compose
+# Docker Compose
 ### Wat is Docker Compose?
 ### Hoe wordt het gebruikt om Docker Containers te beheren?
 ### Voorbeeld
