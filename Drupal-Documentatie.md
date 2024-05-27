@@ -9,9 +9,9 @@ Ik koos voornamelijk voor Drupal omdat het door een Belg is gecreëerd.
 # Opstart-instructies
 ### Step-By-Step 
 1. Maak een mysqldatabase image aan met het commando:\
- 'docker run -d --name mysqldatabase -e MYSQL_ROOT_PASSWORD=root mysql:latest' 
+ `docker run -d --name mysqldatabase -e MYSQL_ROOT_PASSWORD=root mysql:latest`
 2. Maak en run een container van deze image, en link het met mysqldatabase met volgend commando:\
- 'docker run -d --name drupal-container -p 8080:80 --link mysqldatabase -e MYSQL_USERNAME=root -e MYSQL_PASSWORD=root drupal:latest'
+ `docker run -d --name drupal-container -p 8080:80 --link mysqldatabase -e MYSQL_USERNAME=root -e MYSQL_PASSWORD=root drupal:latest`
 3. Surf naar http://localhost:8080 en vul de forms in
 4. Onder 'Set up database' -> 'Advanced options' moet je de hostnaam aanpassen naar de naam van je DB container
 
