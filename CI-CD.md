@@ -10,6 +10,7 @@
    * Voeg de volgende secrets toe: * DOCKER_USERNAME : Je gebruikersnaam op Docker Hub
                                    * DOCKER_PASSWORD : Je wachtwoord op Docker Hub
 
+
 ## 2. Maak een "GitHub Actions Workflow"
    1. In je GitHub repository, maak je een folder aan genaamd ".github/workflows"
    2. In deze folder maak je een bestand aan genaamd "docker-image.yml"
