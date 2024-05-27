@@ -65,6 +65,5 @@ jobs:
 
 ## 6. Nu kan je onder "Actions" in je repository de workflow in actie zien
 
-
-
+![GitHubWorkflowInAction](https://github.com/TizianLange/IT-Landscape/assets/161643724/b8bec01a-7a95-45e2-99ec-18ba8dca8971)
 
