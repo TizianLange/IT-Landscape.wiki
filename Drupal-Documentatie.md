@@ -27,9 +27,9 @@ Ik koos voornamelijk voor Drupal omdat het door een Belg is gecreëerd.
 6. Duw op 'Save Changes'
 ### Screenshots verschillende stappen
 ![drupalguide1](https://github.com/TizianLange/IT-Landscape/assets/161643724/8a80bb25-7be3-4468-93ee-3af1299864e6)
-![dr
+![drupalguide2](https://github.com/TizianLange/IT-Landscape/assets/161643724/71c8e2d1-019d-4b32-b8ce-88dfcf627360)
 ![drupalguide3](https://github.com/TizianLange/IT-Landscape/assets/161643724/f7a2f7a2-db6b-466e-9540-ddd2a2d39f77)
-upalguide2](https://github.com/TizianLange/IT-Landscape/assets/161643724/71c8e2d1-019d-4b32-b8ce-88dfcf627360)
+
 
 ### Screenshot eindresultaat
 ![drupalguide4](https://github.com/TizianLange/IT-Landscape/assets/161643724/67f1e29d-526d-41f4-9766-8bf4bffcea92)
