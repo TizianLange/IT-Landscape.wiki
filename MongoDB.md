@@ -27,7 +27,8 @@ Je kan verbinden met de DB door gebruik te maken van de MongoDB shell met volgen
 3. `touch docker-compose.yml` : Maak een leeg docker-compose.yml bestand aan
 4. Pas het docker-compose.yml bestand aan en voeg volgende lijnen code toe
 
-`version: '3.8'
+
+version: '3.8'
 
 services:
   mongo:
@@ -40,7 +41,7 @@ services:
       MONGO_INITDB_ROOT_PASSWORD: password
     volumes:
       - ./data/db:/data/db
-`
+
 ### Uitleg:
 * `version` : Bepaalt de versie van Docker Compose
 * `services` : Bepaalt welke services uitgevoerd worden
