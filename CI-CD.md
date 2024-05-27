@@ -14,7 +14,7 @@
    1. In je GitHub repository, maak je een folder aan genaamd ".github/workflows"
    2. In deze folder maak je een bestand aan genaamd "docker-image.yml"
 
-## 3. Voeg volgende inhoud toe aan dit bestand en vervang "dockerhub-gebruikersnaam/repository-naam" met je gebruikersnaam en naam van je repository: 
+## 3. Voeg volgende inhoud toe aan dit bestand: 
 ```yaml
 
 name: Build and Push Docker Image
