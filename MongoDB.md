@@ -28,19 +28,19 @@ Je kan verbinden met de DB door gebruik te maken van de MongoDB shell met volgen
 4. Pas het docker-compose.yml bestand aan en voeg volgende lijnen code toe
 
 
-version: '3.8'
+> `version: '3.8'`
 
-services:
-  mongo:
-    image: mongo:latest
-    container_name: mongoDb
-    ports:
-      - "27017:27017"
-    environment:
-      MONGO_INITDB_ROOT_USERNAME: admin
-      MONGO_INITDB_ROOT_PASSWORD: password
-    volumes:
-      - ./data/db:/data/db
+> `services:`
+>   `mongo:`
+>     `image: mongo:latest`
+>     `container_name: mongoDb`
+>     `ports:`
+>       `- "27017:27017"`
+>     `environment:`
+>       `MONGO_INITDB_ROOT_USERNAME: admin`
+>       `MONGO_INITDB_ROOT_PASSWORD: password`
+>     `volumes:`
+>       `- ./data/db:/data/db`
 
 ### Uitleg:
 * `version` : Bepaalt de versie van Docker Compose
