@@ -39,6 +39,7 @@ Je kan verbinden met de DB door gebruik te maken van de MongoDB shell met volgen
      environment:
        MONGO_INITDB_ROOT_USERNAME: admin
        MONGO_INITDB_ROOT_PASSWORD: password
+```
 
 
 ### Uitleg:
