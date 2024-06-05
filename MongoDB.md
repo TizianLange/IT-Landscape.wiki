@@ -2,7 +2,7 @@
 
 ## Normaal:
 
-## Starten van DB
+###  Starten van DB
 1. `docker pull mongo` : Met dit commando kan je de vereiste image vanuit de Docker Hub naar je computer downloaden.
 2. `docker run --name mongoDb -p 27017:27017 -d mongo` : Met dit commando maak je een container aan volgens de MongoDB image en activeer je deze ook meteen
    * `--name` : Met deze optie voeg je een naam aan de container toe
@@ -11,12 +11,12 @@
    * `-p 27017:27017` : Deze optie mapped de port van de container (default=27017) aan de port van de locale machine 
 3. `docker ps` : Gebruik dit commando om na te gaan of de MongoDB container actief is
 
-## Verbinden met DB
+### Verbinden met DB
 Je kan verbinden met de DB door gebruik te maken van de MongoDB shell met volgend commando
 `docker exec -it mongoDb mongo`
 
 
-## Afsluiten van DB
+### Afsluiten van DB
 1.`docker stop mongoDb` : Hiermee stop je de mongoDb container
 2. `docker rm mongoDb`: Hiermee verwijder je de container
 
