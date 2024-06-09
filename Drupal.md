@@ -1,4 +1,6 @@
 # Drupal
+### Wat is Drupal?
+Drupal is een gratis, open-source CMS om websites eenvoudig te maken en beheren. Het is erg flexibel en schaalbaar waardoor gebruikers er websites kunnen mee maken van persoonlijke blogs tot grootschalige/professionele websites.
 ### Uitleg keuze
 Ik koos voornamelijk voor Drupal omdat het door een Belg is gecreëerd.
 ### Belangrijkste concepten
