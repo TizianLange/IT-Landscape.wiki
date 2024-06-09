@@ -24,21 +24,29 @@ https://docs.docker.com/get-docker/
 # Basis commando's
 * docker run: Maak een container aan en voert deze uit (Gebaseerd op een Docker Image)\
 **syntax**: `docker run <image_name>`
+
 * docker ps: Geeft een lijst van alle containers die actief zijn\
 **syntax**: `docker ps\`
 Opties: docker ps -a Geeft een lijst van alle containers. Dus inclusief niet actieve containers
+
 * docker stop: Stopt een bepaalde container in uitvoering\
 **syntax**: `docker stop <container_id> **_of_** docker stop <container_naam>`
+
 * docker start: Voert een bepaalde container uit\
 **syntax**: `docker start <container_id> **_of_** docker start <container_naam>`
+
 * docker restart: Herstart een bepaalde container\
 **syntax**: `docker restart <container_id> **_of_** docker restart <container_naam>`
+
 * docker rm: Verwijder 1 of meerdere containers (die niet uitgevoerd worden)\
 **syntax**: `docker rm <container_id **_of_** container_naam>`
+
 * docker rmi: Verwijder 1 of meerdere Docker Images\
 **syntax**: `docker rmi <image_id **_of_** image_naam>`
+
 * docker pull: Krijg een Docker Image vanuit een registry (bv. Docker Hub)\
 **syntax**: `docker pull <image_naam>`
+
 * docker build: Maak een Docker Image aan de hand van een Dockerfile\
 **syntax**: `docker build -t <image_naam> <path_naar_dockerfile>`
 
