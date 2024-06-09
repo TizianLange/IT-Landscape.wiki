@@ -1,7 +1,7 @@
 ## Wat is MongoDb?
 MongoDB is een open-source NoSQL database. MongoDB staat bekend voor zijn schaalbaarheid en flexibiliteit. Het verschil met traditionele relationele databases is dat MongoDB data bewaard in flexibele JSON-like documenten. Dit maakt het eenvoudiger om niet gestructureerde en half gestructureerde data te beheren. MongoDB is gemaakt om grote volumes data te beheren. Nog een voordeel dat MongoDB aanbiedt is dat het developers een meer natuurlijke en efficiënte manier aanbiedt om met de data te werken.  
 
-##  Stappenplan
+##  Stappenplan voor opstarten van een MongoDB
 
 ## Normaal:
 
