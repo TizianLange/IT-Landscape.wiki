@@ -17,8 +17,6 @@ Ik koos voornamelijk voor Drupal omdat het door een Belg is gecreëerd.
 3. Surf naar http://localhost:8080 en vul de forms in
 4. Onder 'Set up database' -> 'Advanced options' moet je de hostnaam aanpassen naar de naam van je DB container
 
-### Hulpbronnen
-
 ##  Mijn CV-pagina
 ### Stap-per-stap
 1. Surf naar http://localhost:8080/
