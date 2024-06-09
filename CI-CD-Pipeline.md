@@ -1,6 +1,7 @@
 # Wat is een CI/CD pipeline?
 CI/CD staat voot Continuous Integration en Continuous Deployment (of Delivery). Het is een reeks geautomatiseerde processen die het mogelijk maken om software continue te integreren en deployen. De pipeline zorgt ervoor dat wijzigingen in de code automatisch worden gebouwd , getest en gedeployed.
-# Tutorial
+
+# Tutorial Opstellen van een CI/CD Pipeline
 
 ## Benodigdheden
 * Een account op Docker Hub
