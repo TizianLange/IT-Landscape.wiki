@@ -1,4 +1,6 @@
-# Drupal
+# CMS
+### Wat is een CMS?
+Een CMS, of Content Management Systeem, is software die er voor zorgt dat gebruikers een website eenvoudig kunnen maken en beheren zonder dat de gebruiker technische kennis hoeft te hebben. Enkele voorbeelden van bekende Content Management Systemen zijn: Drupal, WordPress en Joomla. Ik koos voor Drupal voor deze opdracht.
 ### Wat is Drupal?
 Drupal is een gratis, open-source CMS om websites eenvoudig te maken en beheren. Het is erg flexibel en schaalbaar waardoor gebruikers er websites kunnen mee maken van persoonlijke blogs tot grootschalige/professionele websites.
 ### Uitleg keuze
