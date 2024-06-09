@@ -20,8 +20,8 @@ Je kan verbinden met de DB door gebruik te maken van de MongoDB shell met volgen
 
 
 ### Afsluiten van DB
-1.`docker stop mongoDb` : Hiermee stop je de mongoDb container
-2. `docker rm mongoDb`: Hiermee verwijder je de container
+`docker stop mongoDb` : Hiermee stop je de mongoDb container
+`docker rm mongoDb`: Hiermee verwijder je de container
 
 ## Met Docker Compose:
 
